@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "omilaser-export",
+  "name": "OmiLaser Export",
+  "kind": "plugin",
+  "version": "0.51.0",
+  "licence": "MIT",
+  "min_app_version": "0.51.0",
+  "summary": "Exports for laser cutting: LightBurn projects (.lbrn2) with layers and cut settings, and SVGs in LightBurn's colours, from OmiLaser's parts and layouts.",
+  "category": "generators",
+  "tags": [
+    "laser",
+    "lightburn",
+    "export",
+    "svg",
+    "laser-cutting",
+    "engraving"
+  ],
+  "permissions": [],
+  "files": [
+    {
+      "asset": "omilaser-export-0.51.0.zip",
+      "role": "package"
+    }
+  ]
+}
